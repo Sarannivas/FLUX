@@ -1,0 +1,6 @@
+# build output (published as GitHub Release assets instead)
+dist/
+desktop/web/
+desktop/*.syso
+# local editor / assistant settings
+.claude/
